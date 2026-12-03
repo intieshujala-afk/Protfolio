@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tithly Barua | Academic Portfolio</title>
+<meta name="description" content="Academic portfolio of Tithly Barua, Bachelor of Information Technology, Auckland Institute of Studies: seven group presentations and reflections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#ffffff;--ink:#141a33;--mute:#5f6785;--green:#2a2f7a;--red:#6c4cf5;--gold:#1fb5a5;--line:#e0e4f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1020;--card:#131a30;--ink:#eceffb;--mute:#9aa3c4;--green:#a9b4ff;--red:#9b86ff;--gold:#3ddcc8;--line:#232c4a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;font-family:'Plus Jakarta Sans',Inter,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:'Plus Jakarta Sans',Inter,sans-serif;margin-right:auto}nav a{text-decoration:none;font-size:14px;color:var(--mute)}nav a:hover{color:var(--red)}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:20}
+.hero{padding:88px 0 64px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-90px;top:30px;width:340px;height:340px;border-radius:50%;background:var(--red);opacity:.9}
+.hero:after{content:"";position:absolute;right:-20px;top:100px;width:340px;height:340px;border-radius:50%;background:var(--gold);opacity:.75;mix-blend-mode:multiply}
+.hero .wrap{position:relative;z-index:2}
+.tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600}
+.hero h1{font-size:clamp(38px,7.5vw,76px);font-weight:800;letter-spacing:-.035em;line-height:1.08;margin:14px 0 18px;max-width:760px}.hero h1 em{color:var(--red)}
+.hero p.lead{max-width:560px;font-size:19px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.chips span{border:1px solid var(--ink);padding:5px 14px;border-radius:99px;font-size:14px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:30px;max-width:760px}
+.info div{background:var(--card);padding:14px 18px}.info small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.info b{font-weight:600}
+section{padding:72px 0}.num{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:var(--red);font-size:15px}
+h2.t{font-size:clamp(30px,5vw,46px);margin:6px 0 22px}
+.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{font-size:20px;margin-bottom:10px}.box li{margin:8px 0}.box ul{padding-left:18px;margin:0}
+.road{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:26px}
+.road a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;transition:.2s}
+.road a:hover{transform:translateY(-4px);border-color:var(--red)}.road small{color:var(--red);font-weight:600}.road span{display:block;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:17px;line-height:1.3;margin-top:4px}
+.art{border-top:1px solid var(--line)}
+.head{display:flex;gap:18px;align-items:flex-start}.big{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:clamp(70px,13vw,140px);line-height:.8;color:var(--gold);font-weight:700}
+.focus{color:var(--mute);margin:10px 0 24px}
+figure{margin:0 0 24px}figure img{width:100%;border-radius:14px;display:block;cursor:zoom-in;border:1px solid var(--line)}
+figure.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:700px){figure.two{grid-template-columns:1fr}}
+figcaption{font-size:13px;color:var(--mute);font-style:italic;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.cards .box h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-family:Inter,sans-serif;color:var(--green);font-weight:600}
+.cards .box.ref{background:var(--green);color:#fff;border:0}.cards .box.ref h3{color:var(--gold)}
+@media(prefers-color-scheme:dark){.cards .box.ref{background:#1d2552}}
+.cards p{margin:0;font-size:15.5px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--green);color:#fff;font-weight:600}@media(prefers-color-scheme:dark){th{background:#1d2552}}td:first-child{font-weight:600;color:var(--red)}tr:last-child td{border:0}
+.quote{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:clamp(22px,3.2vw,30px);line-height:1.35;border-left:4px solid var(--red);padding-left:20px;margin:30px 0}
+footer{background:var(--green);color:#fff;padding:40px 0;text-align:center;font-size:14px}@media(prefers-color-scheme:dark){footer{background:#080c18}}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:20px}#lb img{max-width:100%;max-height:100%;border-radius:10px}
+@media print{nav,#bar{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="wrap"><b>Tithly Barua</b><a href="#overview">Overview</a><a href="#artefacts">Artefacts</a><a href="#skills">Skills</a><a href="#reflection">Reflection</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag">Academic Portfolio · Professional Skills</span>
+<h1>Learning through <em>ideas,</em> people &amp; practice</h1>
+<p class="lead">A reflective record of my learning through seven group presentations.</p>
+<div class="chips"><span>Communication</span><span>Collaboration</span><span>Critical Thinking</span><span>Cultural Awareness</span></div>
+<div class="info"><div><small>Student</small><b>Tithly Barua</b></div><div><small>Student ID</small><b>20251633</b></div><div><small>Programme</small><b>Bachelor of Information Technology</b></div><div><small>Institution</small><b>Auckland Institute of Studies (AIS)</b></div></div>
+</div></header>
+
+<section id="overview"><div class="wrap">
+<span class="num">01</span><h2 class="t">Portfolio Overview</h2>
+<div class="grid2 rv">
+<div>
+<p>This portfolio presents my learning journey through seven group presentations at Auckland Institute of Studies, covering customer service in an IT company, customer challenges, Zero Trust cybersecurity, exploitative labour in technology manufacturing, Māori culture, Bangladesh, and the Spark billing-day case study.</p>
+<p>It is not simply a collection of topics. It is a reflective record of how I researched, shared ideas, worked with my group, organised information and communicated with an audience. Working with the same group across all activities showed me the value of consistent collaboration, while each new topic required us to adapt to what the audience needed to understand.</p>
+<p><b>Purpose:</b> to demonstrate evidence of my learning and professional skill development through authentic group work, connecting each artefact with reflection on communication, teamwork, research, problem-solving, digital literacy, ethical awareness and cultural understanding.</p>
+</div>
+<div class="box"><h3>Selection Rationale</h3><ul>
+<li><b>Range of learning:</b> customer service, security, ethics, culture and a business case.</li>
+<li><b>Collaborative practice:</b> all seven presentations with the same group.</li>
+<li><b>Professional relevance:</b> customer experience, secure systems, service reliability, responsible technology.</li>
+<li><b>Personal development:</b> confidence, audience awareness and clear explanation.</li></ul></div>
+</div>
+<div class="road" id="road"></div>
+</div></section>
+
+<div id="artefacts"></div>
+
+<section id="skills"><div class="wrap rv">
+<span class="num">02</span><h2 class="t">Professional Skills Mapping</h2>
+<p>Across the seven artefacts I developed skills relevant to academic study and professional IT environments.</p>
+<div class="tw"><table>
+<tr><th>Skill</th><th>Evidence across artefacts</th><th>Development / workplace relevance</th></tr>
+<tr><td>Communication</td><td>Explaining CRM, customer challenges, Zero Trust and cultural topics to an audience.</td><td>Clear explanations, audience awareness and organised delivery.</td></tr>
+<tr><td>Teamwork &amp; collaboration</td><td>All seven presentations completed with the same group; planning and discussion supported shared work.</td><td>Contributing reliably, listening to others and coordinating tasks.</td></tr>
+<tr><td>Critical thinking &amp; problem-solving</td><td>Customer challenges and the Spark billing-day case encouraged analysis and response planning.</td><td>Identifying issues, considering impacts and communicating practical thinking.</td></tr>
+<tr><td>Digital &amp; technical literacy</td><td>CRM and Zero Trust connected business information systems with cybersecurity concepts.</td><td>Confidence with IT topics and explaining technical ideas.</td></tr>
+<tr><td>Ethical awareness</td><td>Exploitative labour in technology manufacturing highlighted human and social impacts.</td><td>Considering responsibility and ethical questions in technology.</td></tr>
+<tr><td>Cultural awareness &amp; inclusion</td><td>Māori culture and Bangladesh presentations supported intercultural learning.</td><td>Respecting different perspectives and communicating across cultures.</td></tr>
+<tr><td>Research &amp; information organisation</td><td>Each presentation required topic exploration and selection of information for slides.</td><td>Summarising material, structuring content and supporting a coherent message.</td></tr>
+<tr><td>Planning &amp; time management</td><td>Group preparation and presentation delivery required coordination.</td><td>Managing deadlines and contributing to shared outcomes.</td></tr>
+</table></div>
+</div></section>
+
+<section id="reflection" class="art"><div class="wrap">
+<span class="num">03</span><h2 class="t">Overall Reflection</h2>
+<div class="cards rv">
+<div class="box"><h3>What I have learned</h3><p>My learning went beyond the content of each topic. I practised communicating information, contributing to a group, organising ideas and reflecting on how technology connects with people and society. A cybersecurity topic needs clear technical explanation, while a cultural or ethical topic needs respectful and thoughtful communication. Successful teamwork also depends on individual responsibility: each member prepares, contributes and helps keep the presentation connected.</p></div>
+<div class="box"><h3>Strengths developed</h3><ul><li>Collaborating and sharing preparation with teammates.</li><li>Communicating IT, business, ethical and cultural topics.</li><li>Connecting academic topics with real-world people, services and organisations.</li><li>Audience awareness and respectful communication.</li></ul></div>
+<div class="box ref"><h3>Areas for further development</h3><p>I want to improve my confidence when answering unexpected questions, support explanations with stronger evidence, make technical information more concise, and deliver with steady pacing and visuals that support rather than distract from the message.</p></div>
+</div>
+<p class="quote rv">Professional skills are developed through preparation, collaboration, reflection and communication.</p>
+<p class="rv"><b>Conclusion.</b> This portfolio captures a meaningful part of my academic development through seven group presentations, showing learning across technical, business, ethical and cultural dimensions. I will carry these lessons forward as I continue my studies and prepare for a career in Information Technology.</p>
+</div></section>
+
+<footer>Tithly Barua · 20251633 · Bachelor of Information Technology · Auckland Institute of Studies</footer>
+<div id="lb"><img alt=""></div>
+
+<script>
+const A=[
+{t:"Customer Service Activity in an IT Company: CRM",f:"Customer experience, business systems, communication and information management",i:[["1","Group presentation on customer service activities and CRM in an IT company."]],
+c:"Our first presentation focused on customer service in an IT company and the role of Customer Relationship Management (CRM). Users expect clear communication, timely support and consistent handling of enquiries, so we explored how businesses can organise customer information and manage interactions more effectively.",
+a:"We examined CRM as a structured way to manage customer details, service interactions and follow-up, and communicated the link between organised information and a better customer experience. The topic highlighted listening to customers and keeping useful records so service teams can respond appropriately.",
+h:"The challenge was presenting a business concept in a way the audience could understand rather than relying on technical terms. Shared preparation and discussion helped us connect our sections and support the central message.",
+r:"Customer service and technology are closely connected. A CRM system is not only a software tool; it supports communication, relationship building and service quality. In future IT work I will consider the customer’s experience alongside the technical solution."},
+{t:"Customer Challenges: Understanding and Responding to Customer Needs",f:"Problem identification, customer-focused thinking, communication and solution development",i:[["2","Group presentation exploring customer challenges and customer-focused responses."]],
+c:"This presentation explored customer challenges and the importance of recognising problems from the customer’s point of view. Customers may experience confusion, delays, communication gaps or difficulty using a product, and understanding the challenge clearly is the first step before suggesting a response.",
+a:"We considered how a customer issue can be identified, explained and addressed, focusing on making the problem understandable and linking it with a suitable response that is practical and relevant to the people experiencing it.",
+h:"Group members may interpret a challenge from different perspectives. We needed to align our explanations and keep the focus on the customer, and discussion helped us build a presentation with a shared direction.",
+r:"I developed a stronger appreciation for empathy and structured problem-solving: listen carefully, clarify the issue and avoid assuming what a customer needs. This will help in IT support, customer service and team-based projects."},
+{t:"Zero Trust Cybersecurity",f:"Cybersecurity awareness, risk-based thinking, digital literacy and technical communication",i:[["3","Group presentation explaining the Zero Trust cybersecurity approach."]],
+c:"Our presentation introduced a security approach built on the idea that access should not be automatically trusted. In modern IT environments users, devices and applications connect from different locations, so security must be considered continuously and access based on appropriate verification.",
+a:"We explained the central concept of Zero Trust and its relevance to protecting information and systems, covering identity verification, access control and limiting access to what is appropriate. Key ideas: access is not trusted just because a user or device is inside a network, and verification and controlled access are essential.",
+h:"Cybersecurity can become complex with specialised terminology. We organised the information and supported one another during preparation so the main idea stayed accessible and did not overwhelm the audience.",
+r:"Cybersecurity is not a one-time action but an ongoing responsibility. In future I will pay greater attention to secure access, verification and explaining security risks clearly."},
+{t:"Exploitative Labour in Technology Manufacturing",f:"Ethical awareness, social responsibility, research and critical thinking",i:[["4","Group presentation on exploitative labour in technology manufacturing."]],
+c:"Technology products are part of everyday life, but their production can involve complex supply chains and human consequences. This presentation encouraged us to look beyond the finished device and consider the people involved in manufacturing.",
+a:"We raised awareness of labour-related concerns and the ethical responsibilities connected with technology production, linking technology with human rights, fairness and accountability.",
+h:"A sensitive social topic must be handled carefully and respectfully. We organised information in a balanced way and, through group discussion, built a shared understanding of it as an important ethical concern.",
+r:"This broadened my view of the IT industry. Being a technology professional also means thinking about ethical impacts and the wider supply chain, not only whether technology works but whether its production is responsible."},
+{t:"Māori Culture: Understanding Indigenous Perspectives in Aotearoa",f:"Cultural awareness, respectful communication, inclusion and bicultural learning",i:[["5","Group presentation sharing learning about Māori culture in Aotearoa New Zealand."]],
+c:"This presentation focused on Māori culture, an important part of the identity and history of Aotearoa New Zealand. Learning about Māori perspectives supported a deeper understanding of the cultural context in which I study.",
+a:"We shared information about Māori culture and its significance, approaching it with respect and recognising that culture includes values, traditions, identity and relationships, while remaining mindful of respectful representation.",
+h:"Presenting cultural material requires care because meaning can be lost when information is simplified. We worked together to organise the topic respectfully and were thoughtful about the words and examples we used.",
+r:"I developed cultural awareness and respect for Māori perspectives. Inclusive communication involves openness, listening and acknowledging cultural context, and I will keep building this understanding in study and work."},
+{t:"Bangladesh: Culture, Heritage and Identity",f:"Intercultural communication, cultural representation, research and identity",i:[["6","Group presentation introducing Bangladesh and its cultural identity."]],
+c:"This presentation let me share knowledge about my home country and its cultural identity. Cultural presentations help classmates learn about one another and create a more inclusive learning environment.",
+a:"By selecting and organising information, we created a clear overview that people from different backgrounds could understand, connecting personal cultural knowledge with academic communication and group learning.",
+h:"The challenge was deciding which details best represent a diverse culture in limited time. Group coordination and careful selection of content kept a clear theme.",
+r:"My confidence in sharing cultural knowledge and communicating across backgrounds grew. Intercultural communication builds understanding when presented with pride, accuracy and respect, a skill for multicultural study groups and professional teams."},
+{t:"Fixing My Spark on Billing Day: Group Assignment and Presentation",f:"Case analysis, problem-solving, service reliability, collaboration and presentation delivery",i:[["7a","Figure 7A. Group discussion and assignment preparation for the Spark billing-day case."],["7b","Figure 7B. Group presentation of the Spark billing-day analysis and proposed response."]],
+c:"This artefact covers our presentation and assignment on the Spark billing-day issue. Two photos show the process: group discussion during preparation, and the final presentation, from planning to communicating our ideas.",
+a:"The case focused on a billing-day challenge and the need for service reliability during an important operational period. We discussed the issue, developed the assignment and presented our analysis, connecting problem-solving with stable systems and clear customer communication.",
+h:"Preparing the work needed coordination and agreement on how to communicate the case. Discussion helped us share ideas, and during delivery we explained the issue and our proposed approach in a structured way.",
+r:"This connected academic work with a realistic IT service challenge. Technical problems can affect customers and business operations at critical times, and early planning, group discussion and clear explanation are valuable skills for future IT projects."}
+];
+const L=["Context &amp; Purpose","Analysis &amp; Presentation","Challenges &amp; Collaborative Response","Personal Reflection &amp; Future Application"],K=["c","a","h","r"];
+const $=s=>document.querySelector(s);let out="",road="";
+A.forEach((x,k)=>{const n=k+1;
+road+=`<a href="#a${n}"><small>Artefact ${n}</small><span>${x.t.split(":")[0]}</span></a>`;
+const figs=x.i.map(([f,c])=>`<figure><img src="images/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join("");
+out+=`<section class="art" id="a${n}"><div class="wrap rv"><div class="head"><div class="big">0${n}</div><div><span class="tag">Artefact ${n} · Collaborative group presentation</span><h2 class="t" style="margin-top:8px">${x.t}</h2></div></div>
+<p class="focus"><b>Learning focus:</b> ${x.f}</p><div class="${x.i.length>1?"two":""}" style="${x.i.length>1?"display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;":""}">${figs}</div>
+<div class="cards">${K.map((q,j)=>`<div class="box${j==3?" ref":""}"><h3>${L[j]}</h3><p>${x[q]}</p></div>`).join("")}</div></div></section>`});
+$("#road").innerHTML=road;$("#artefacts").innerHTML=out;
+const io=new IntersectionObserver(e=>e.forEach(i=>i.isIntersecting&&i.target.classList.add("in")),{threshold:.08});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+const lb=$("#lb");document.addEventListener("click",e=>{if(e.target.matches("figure img")){lb.firstElementChild.src=e.target.src;lb.style.display="flex"}else if(lb.contains(e.target)||e.target===lb)lb.style.display="none"});
+</script>
+</body>
+</html>
